@@ -15,7 +15,7 @@ export default function Hero({ onOpenBooking }) {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
           
           {/* Left Content */}
-          <div className="lg:col-span-7 flex flex-col items-start gap-5">
+          <div className="lg:col-span-7 flex flex-col items-start gap-5 text-center sm:text-left">
             
             {/* Google Rating Badge */}
             <a
@@ -46,7 +46,7 @@ export default function Hero({ onOpenBooking }) {
             </p>
 
             {/* CTAs */}
-            <div className="flex flex-wrap items-center gap-3 w-full sm:w-auto pt-1">
+            <div className="flex flex-wrap items-center justify-center sm:justify-start gap-3 w-full sm:w-auto pt-1">
               <button onClick={onOpenBooking} className="btn-primary py-3 px-6 w-full sm:w-auto">
                 <Calendar size={18} /> Book Appointment
               </button>
@@ -61,7 +61,7 @@ export default function Hero({ onOpenBooking }) {
             </div>
 
             {/* Feature Pills */}
-            <div className="grid grid-cols-3 gap-3 pt-5 border-t border-[var(--border-color)] w-full mt-1">
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-5 border-t border-[var(--border-color)] w-full mt-1">
               {[
                 { icon: ShieldCheck, title: "100% Painless", sub: "Laser & Micro-Tech" },
                 { icon: Award, title: "17+ Services", sub: "Multi-Specialty" },
@@ -81,14 +81,14 @@ export default function Hero({ onOpenBooking }) {
           </div>
 
           {/* Right Image */}
-          <div className="lg:col-span-5 relative">
-            <div className="relative mx-auto max-w-md lg:max-w-none">
+          <div className="lg:col-span-5 relative w-full">
+            <div className="relative mx-auto max-w-sm sm:max-w-md lg:max-w-none">
               
               <div className="relative rounded-2xl overflow-hidden shadow-lg border border-[var(--border-color)]">
                 <img
                   src="/images/hero.png"
                   alt="Elite Dental Clinic Interior"
-                  className="w-full h-[380px] object-cover hover:scale-[1.03] transition-transform duration-700"
+                  className="w-full h-[280px] sm:h-[340px] lg:h-[380px] object-cover hover:scale-[1.03] transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
                 <div className="absolute bottom-3 left-3 right-3 text-white p-3 backdrop-blur-sm bg-black/30 rounded-xl border border-white/10">

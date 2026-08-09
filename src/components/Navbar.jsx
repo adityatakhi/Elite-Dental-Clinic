@@ -35,8 +35,8 @@ export default function Navbar({ activeTheme, setTheme, onOpenBooking }) {
     <header className="sticky top-0 z-50 w-full transition-all duration-300">
       {/* Top Banner Bar */}
       <div className="bg-[var(--accent-primary)] text-white text-xs py-2 px-4 shadow-sm">
-        <div className="container flex flex-wrap justify-between items-center gap-2">
-          <div className="flex items-center gap-4">
+        <div className="container flex flex-col gap-2 sm:flex-row sm:justify-between sm:items-center">
+          <div className="flex flex-wrap items-center gap-2 sm:gap-4">
             <span className="flex items-center gap-1.5 font-medium">
               <MapPin size={13} /> Dwarka Sector 19, Delhi
             </span>
@@ -44,7 +44,7 @@ export default function Navbar({ activeTheme, setTheme, onOpenBooking }) {
               <Clock size={13} /> {status.detail}
             </span>
           </div>
-          <div className="flex items-center gap-4">
+          <div className="flex flex-wrap items-center gap-2 sm:gap-4">
             <a href={`tel:${CLINIC_INFO.phone}`} className="flex items-center gap-1.5 hover:underline font-bold">
               <Phone size={13} /> Call: {CLINIC_INFO.phone}
             </a>
@@ -62,20 +62,20 @@ export default function Navbar({ activeTheme, setTheme, onOpenBooking }) {
 
       {/* Main Navbar Body */}
       <div className={`transition-all duration-300 ${scrolled ? 'py-2.5 bg-[var(--bg-glass)] backdrop-blur-md shadow-md border-b border-[var(--border-glass)]' : 'py-3.5 bg-[var(--bg-primary)] border-b border-[var(--border-color)]/60'}`}>
-        <div className="container flex items-center justify-between">
+        <div className="container flex items-center justify-between gap-2 sm:gap-3">
 
           {/* Logo with Image */}
-          <a href="#hero" className="flex items-center gap-3 group no-underline">
+          <a href="#hero" className="flex items-center gap-2 sm:gap-3 group no-underline min-w-0">
             <img
               src="/images/logo.png"
               alt="Elite Dental Clinic Logo"
-              className="w-11 h-11 rounded-xl object-contain shadow-md group-hover:scale-105 transition-transform"
+              className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl object-contain shadow-md group-hover:scale-105 transition-transform shrink-0"
             />
-            <div>
-              <div className="font-heading font-extrabold text-xl leading-tight text-[var(--text-primary)] tracking-tight">
+            <div className="min-w-0">
+              <div className="font-heading font-extrabold text-lg sm:text-xl leading-tight text-[var(--text-primary)] tracking-tight">
                 ELITE <span className="gradient-text">DENTAL</span>
               </div>
-              <div className="text-[10px] uppercase font-bold tracking-widest text-[var(--text-secondary)]">
+              <div className="text-[9px] sm:text-[10px] uppercase font-bold tracking-widest text-[var(--text-secondary)]">
                 Clinic & Cosmetic Center
               </div>
             </div>
@@ -96,7 +96,7 @@ export default function Navbar({ activeTheme, setTheme, onOpenBooking }) {
           </nav>
 
           {/* Right Action Cluster */}
-          <div className="flex items-center gap-3">{/* Theme Selector */}
+          <div className="flex items-center gap-2 sm:gap-3">{/* Theme Selector */}
             <div className="flex items-center bg-[var(--bg-card)] border border-[var(--border-color)] rounded-lg p-1 text-xs">
               <button
                 onClick={() => setTheme('teal')}

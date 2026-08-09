@@ -67,7 +67,7 @@ export default function AppointmentModal({ isOpen, onClose, initialService = '' 
 
   return (
     <div className="modal-overlay" onClick={resetForm}>
-      <div className="modal-card p-6 md:p-8" onClick={(e) => e.stopPropagation()}>
+      <div className="modal-card p-4 sm:p-6 md:p-8" onClick={(e) => e.stopPropagation()}>
         
         {/* Header */}
         <div className="flex items-center justify-between pb-4 mb-6 border-b border-[var(--border-color)]">
@@ -204,7 +204,7 @@ export default function AppointmentModal({ isOpen, onClose, initialService = '' 
             </div>
 
             {/* Actions */}
-            <div className="flex items-center justify-end gap-3 pt-4 border-t border-[var(--border-color)]">
+            <div className="flex flex-col-reverse sm:flex-row items-stretch sm:items-center justify-end gap-3 pt-4 border-t border-[var(--border-color)]">
               <button type="button" onClick={resetForm} className="btn-secondary text-sm py-2.5 px-5">
                 Cancel
               </button>
@@ -244,7 +244,7 @@ export default function AppointmentModal({ isOpen, onClose, initialService = '' 
               </div>
             </div>
 
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
+            <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3">
               <a
                 href={getWhatsAppMessage()}
                 target="_blank"

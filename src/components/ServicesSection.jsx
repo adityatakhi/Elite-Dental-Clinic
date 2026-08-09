@@ -41,7 +41,7 @@ export default function ServicesSection({ onSelectServiceToBook }) {
         </div>
 
         {/* Filter Bar */}
-        <div className="bg-[var(--bg-card)] border border-[var(--border-color)] rounded-xl p-3 mb-8 shadow-sm flex flex-col md:flex-row gap-3 items-center justify-between">
+        <div className="bg-[var(--bg-card)] border border-[var(--border-color)] rounded-xl p-3 mb-8 shadow-sm flex flex-col md:flex-row gap-3 items-stretch md:items-center justify-between">
           
           <div className="relative w-full md:w-72">
             <Search className="absolute left-3 top-1/2 -translate-y-1/2 text-[var(--text-muted)]" size={16} />
@@ -59,7 +59,7 @@ export default function ServicesSection({ onSelectServiceToBook }) {
             )}
           </div>
 
-          <div className="flex items-center gap-1.5 overflow-x-auto w-full md:w-auto no-scrollbar">
+          <div className="flex flex-wrap items-center gap-1.5 overflow-x-auto w-full md:w-auto no-scrollbar">
             {categories.map((cat) => (
               <button
                 key={cat}
@@ -83,7 +83,7 @@ export default function ServicesSection({ onSelectServiceToBook }) {
             </button>
           </div>
         ) : (
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-5">
             {filteredServices.map((service) => {
               const IconComp = iconMap[service.icon] || Sparkles;
               return (

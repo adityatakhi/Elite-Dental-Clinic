@@ -30,7 +30,7 @@ export default function ContactSection() {
           <div className="lg:col-span-5 space-y-6">
             
             {/* Realtime Status Banner */}
-            <div className="p-4 rounded-2xl bg-[var(--bg-card)] border border-[var(--border-color)] shadow-sm flex items-center justify-between">
+            <div className="p-4 rounded-2xl bg-[var(--bg-card)] border border-[var(--border-color)] shadow-sm flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
               <div className="flex items-center gap-3">
                 <div className={`w-3 h-3 rounded-full ${status.isOpen ? 'bg-emerald-500 animate-pulse' : 'bg-amber-500'}`}></div>
                 <div>
@@ -56,7 +56,7 @@ export default function ContactSection() {
                   return (
                     <div
                       key={s.day}
-                      className={`flex items-center justify-between text-xs p-2.5 rounded-xl transition-all ${isToday ? 'bg-[var(--accent-light)] border border-[var(--accent-primary)]/30 font-bold text-[var(--accent-primary)]' : 'text-[var(--text-secondary)] hover:bg-[var(--bg-primary)]'}`}
+                      className={`flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between text-xs p-2.5 rounded-xl transition-all ${isToday ? 'bg-[var(--accent-light)] border border-[var(--accent-primary)]/30 font-bold text-[var(--accent-primary)]' : 'text-[var(--text-secondary)] hover:bg-[var(--bg-primary)]'}`}
                     >
                       <div className="flex items-center gap-2">
                         <span className="w-16">{s.day}</span>
@@ -99,7 +99,7 @@ export default function ContactSection() {
                 </div>
               </div>
 
-              <div className="pt-2 flex gap-3">
+              <div className="pt-2 flex flex-col sm:flex-row gap-3">
                 <a
                   href={CLINIC_INFO.mapUrl}
                   target="_blank"
@@ -125,7 +125,7 @@ export default function ContactSection() {
           <div className="lg:col-span-7 h-full">
             <div className="bg-[var(--bg-card)] border border-[var(--border-color)] rounded-3xl p-3 shadow-md h-full flex flex-col justify-between">
               
-              <div className="relative rounded-2xl overflow-hidden h-[450px] lg:h-[550px] w-full border border-[var(--border-glass)]">
+              <div className="relative rounded-2xl overflow-hidden h-[320px] sm:h-[420px] lg:h-[550px] w-full border border-[var(--border-glass)]">
                 {/* Embedded Google Maps iFrame */}
                 <iframe
                   title="Elite Dental Clinic Map"
